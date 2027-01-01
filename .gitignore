@@ -1,0 +1,18 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets / env
+.env
+.env.*
+secrets/
+*.clasp.json
+
+# Raw customer data exports (jangan pernah commit data pelanggan!)
+*.csv
+*.xlsx
+*.xls
+data/
+private/
